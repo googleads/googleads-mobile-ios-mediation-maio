@@ -28,7 +28,7 @@ let package = Package(
   dependencies: [
     .package(
       url: "https://github.com/imobile/MaioSDK-v2-iOS.git",
-      exact: "2.2.3"
+      exact: "2.2.4"
     ),
     .package(
       url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
@@ -48,7 +48,7 @@ let package = Package(
     .binaryTarget(
       name: "MaioAdapter",
       url:
-        "https://dl.google.com/googleadmobadssdk/mediation/ios/maio/MaioAdapter-2.2.3.0.zip",
+        "https://dl.google.com/googleadmobadssdk/mediation/ios/maio/MaioAdapter-2.2.4.0.zip",
       checksum: "cc1bc4ca4dfa35c9aaacbf962448d2b8a88ce6c9dd1a1bed28cf01beb4a7dd5a"
     ),
   ]
