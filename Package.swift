@@ -49,7 +49,7 @@ let package = Package(
       name: "MaioAdapter",
       url:
         "https://dl.google.com/googleadmobadssdk/mediation/ios/maio/MaioAdapter-2.2.4.0.zip",
-      checksum: "cc1bc4ca4dfa35c9aaacbf962448d2b8a88ce6c9dd1a1bed28cf01beb4a7dd5a"
+      checksum: "34566954dd8d83bf701302a59dcd9cf5d833c6b5272d519aa38ab5d97e756fa4"
     ),
   ]
 )
